@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirecting — Mathematics for Machine Learning</title>
+    <script>
+      (function () {
+        var path = window.location.pathname;
+        var base = path.endsWith('/') ? path : path.replace(/\/[^/]*$/, '/');
+        window.location.replace(base + (window.location.hash || '#foreword'));
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
