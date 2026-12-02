@@ -31,7 +31,7 @@ Runs at `http://localhost:3000`.
 
 ## Deploy to GitHub Pages / انتشار روی GitHub Pages
 
-This repository includes an automated GitHub Actions workflow (`.github/workflows/deploy.yml`) and dynamic `VITE_BASE_PATH` / relative-base configuration so the site works cleanly on both user domains (`https://<username>.github.io/`) and project repositories (`https://<username>.github.io/<repo-name>/`).
+This repository includes an automated GitHub Actions workflow (`.github/workflows/static.yml`) and dynamic `VITE_BASE_PATH` / relative-base configuration so the site works cleanly on both user domains (`https://<username>.github.io/`) and project repositories (`https://<username>.github.io/<repo-name>/`).
 
 1. Push this project to a GitHub repository (`main` branch):
    ```bash
