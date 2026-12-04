@@ -1,47 +1,182 @@
-# Mathematics for Machine Learning — Interactive Book Reader
-# کتاب تعاملی ریاضیات برای یادگیری ماشین
+# Mathematics for Machine Learning — Interactive Book
 
-An mdBook-inspired interactive web reader for *Mathematics for Machine Learning* (Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong), featuring **English (`EN`)**, **Persian RTL (`IR`)**, and **Side-by-Side Bilingual (`Both`)** reading modes, offline-bundled KaTeX typesetting and fonts, five color themes, categorized bilingual search, notation lookup, bookmarks, progress tracking, collapsible exercise hints/solutions, and local PDF page viewing.
+An interactive, offline-first digital book reader for *Mathematics for Machine Learning* by Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong.
 
-نسخه وب تعاملی کتاب *ریاضیات برای یادگیری ماشین* با الهام از کتاب آنلاین Rust (`mdBook`)، شامل پشتیبانی کامل آفلاین و لوکال بدون نیاز به اینترنت، سه حالت مطالعه **انگلیسی (`EN`)**، **فارسی راست‌به‌چپ (`IR`)** و **دوزبانه کنار هم**، رندر فرمول‌های ریاضی با KaTeX، پنج پوسته رنگی، جستجوی دوزبانه، کشوی مرجع نمادها، نشانک‌ها و تمرین‌ها با راهنما و راه‌حل تشریحی.
+Designed to make studying mathematical foundations of machine learning more accessible through a modern reading experience, bilingual support, mathematical typesetting, and integrated study tools.
+
+\<p align="center">   \<strong>English · فارسی · Bilingual\</strong> \</p>
 
 ---
 
-## Local & Offline Usage / اجرای لوکال و آفلاین (بدون نیاز به اینترنت)
+## ✨ Features
 
-All fonts (`Fraunces`, `Plus Jakarta Sans`, `IBM Plex Mono`, `Vazirmatn`), KaTeX stylesheets, textbook chapters, search index, and the companion PDF are bundled directly inside the project.
+### 📖 Reading Experience
 
-### 1. Build & Launch Offline Local Server / ساخت و اجرای سرور لوکال:
+- **Three Reading Modes:** English, Persian (RTL), and side-by-side bilingual reading.
+- **Five Color Themes:** Customize the reading environment.
+- **Responsive Interface:** Designed for a comfortable reading experience.
+- **Typography:** Carefully selected fonts for both English and Persian content.
+
+### 🧮 Mathematical Support
+
+- **KaTeX Integration:** High-quality mathematical formula rendering.
+- **Notation Reference:** Integrated mathematical notation lookup.
+- **Exercise Support:** Collapsible hints and detailed solutions.
+
+### 🔍 Study & Navigation
+
+- **Bilingual Search:** Search across English and Persian content.
+- **Bookmarks:** Save important sections for later.
+- **Reading Progress:** Keep track of your learning progress.
+- **PDF Viewer:** Access the companion textbook PDF locally.
+
+### 🌐 Offline-First Architecture
+
+- No external CDN dependencies required for the bundled reading experience.
+- Fonts and KaTeX assets are included locally.
+- Textbook chapters and search index are bundled with the application.
+- Local server support for offline usage.
+
+---
+
+## 🛠️ Technology Stack
+
+| Technology     | Purpose                       |
+| -------------- | ----------------------------- |
+| React 19       | User interface                |
+| TypeScript     | Type safety                   |
+| Vite           | Development and build tooling |
+| Tailwind CSS 4 | Styling                       |
+| KaTeX          | Mathematical typesetting      |
+| Lucide React   | Icons                         |
+| Motion         | UI animations                 |
+| Express        | Local serving                 |
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 22 or later
+- npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/amirrikhtegar/Mathematics-for-Machine-Learning-md-book.git
+
+cd Mathematics-for-Machine-Learning-md-book
+```
+
+Install dependencies:
+
 ```bash
 npm install
+```
+
+### Development Mode
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open:
+
+```text
+http://localhost:3000
+```
+
+### Production Build
+
+Build the application:
+
+```bash
+npm run build
+```
+
+### Local & Offline Mode
+
+Build and launch the local server:
+
+```bash
 npm run local
 ```
-Then open `http://localhost:4173` in your browser. If `dist/` is already built, you can run directly without rebuilding:
+
+The application will be available at:
+
+```text
+http://localhost:4173
+```
+
+If the production build already exists, you can launch the server directly:
+
 ```bash
 npm run serve
 ```
 
-### 2. Development Mode / حالت توسعه:
-```bash
-npm run dev
+---
+
+## 📦 Deployment
+
+This project supports automated deployment through **GitHub Pages** using GitHub Actions.
+
+The repository includes a workflow at:
+
+```text
+.github/workflows/static.yml
 ```
-Runs at `http://localhost:3000`.
+
+### Deployment Instructions
+
+1. Push the project to the `main` or `master` branch.
+2. Open your repository settings.
+3. Navigate to **Settings → Pages**.
+4. Set the deployment source to **GitHub Actions**.
+5. Wait for the deployment workflow to complete.
+
+The workflow automatically builds and deploys the application.
+
+Both repository-based and user-based GitHub Pages paths are supported through dynamic base-path configuration.
 
 ---
 
-## Deploy to GitHub Pages / انتشار روی GitHub Pages
+## 🎯 Project Goals
 
-This repository includes an automated GitHub Actions workflow (`.github/workflows/static.yml`) and dynamic `VITE_BASE_PATH` / relative-base configuration so the site works cleanly on both user domains (`https://<username>.github.io/`) and project repositories (`https://<username>.github.io/<repo-name>/`).
+The primary goal of this project is to provide a comfortable and practical environment for studying the mathematical foundations of machine learning.
 
-1. Push this project to a GitHub repository (`main` branch):
-   ```bash
-   git init
-   git add .
-   git commit -m "Publish Mathematics for Machine Learning interactive book"
-   git branch -M main
-   git remote add origin https://github.com/<your-username>/<your-repo>.git
-   git push -u origin main
-   ```
-2. Open your repository on GitHub and go to **Settings → Pages**.
-3. Under **Build and deployment → Source**, select **GitHub Actions**.
-4. Wait for the **Deploy to GitHub Pages** workflow in **Actions** to finish—your live site URL will appear at the top of **Settings → Pages**.
+Rather than being just another PDF reader, this project combines textbook content with interactive study tools, bilingual accessibility, and an offline-first experience.
+
+---
+
+## 📚 Reference
+
+**Mathematics for Machine Learning**
+
+Authors:
+
+- Marc Peter Deisenroth
+- A. Aldo Faisal
+- Cheng Soon Ong
+
+The original textbook is available at:
+
+[https://mml-book.github.io/](https://mml-book.github.io/)
+
+---
+
+## 📄 License & Attribution
+
+This repository contains an interactive reading application and associated textbook materials.
+
+The original textbook and its contents remain subject to their respective copyright and licensing terms. Please refer to the original publication for details.
+
+---
+
+\<p align="center">
+&#x20; Built with curiosity and a passion for mathematics.
+\</p>
